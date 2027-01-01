@@ -202,3 +202,8 @@ body {
 .zoom-in {
     transform: scale(0.8);
 }
+
+#specific-h1 img {
+    width: 60px;
+    height: auto;
+}
